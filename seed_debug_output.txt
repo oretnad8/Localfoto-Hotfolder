@@ -1,0 +1,22 @@
+Seeding Database...
+Removing deprecated overlays...
+Model Fields in Prisma Client: {}
+Upserting kiosco...
+Seeding Error: PrismaClientKnownRequestError: 
+Invalid `prisma.product.upsert()` invocation in
+C:\Users\Dante Ro\workspace\localfoto_hotfolder\scripts\seed-db.js:518:34
+
+  515 
+  516 for (const p of allProducts) {
+  517     console.log(`Upserting ${p.sku}...`);
+ÔåÆ 518     await prisma.product.upsert(
+The column `is_album` does not exist in the current database.
+    at $n.handleRequestError (C:\Users\Dante Ro\workspace\localfoto_hotfolder\lib\prisma-client\runtime\library.js:121:7315)
+    at $n.handleAndLogRequestError (C:\Users\Dante Ro\workspace\localfoto_hotfolder\lib\prisma-client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\Dante Ro\workspace\localfoto_hotfolder\lib\prisma-client\runtime\library.js:121:6307)
+    at async l (C:\Users\Dante Ro\workspace\localfoto_hotfolder\lib\prisma-client\runtime\library.js:130:9633)
+    at async seed (C:\Users\Dante Ro\workspace\localfoto_hotfolder\scripts\seed-db.js:518:13) {
+  code: 'P2022',
+  clientVersion: '5.22.0',
+  meta: { modelName: 'Product', column: 'is_album' }
+}
